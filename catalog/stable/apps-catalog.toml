@@ -1,4 +1,4 @@
-catalog_sequence = 11
+catalog_sequence = 12
 
 [launcher]
 id = "lantern"
@@ -319,4 +319,26 @@ icon_sha256 = "1486dbb9057dd383ff891ef0d48432ce94beb2bc5bf99f824b60b44a84ca7677"
 [apps.details]
 headline = "Edit photos."
 about = "A photo editor with layers. Built from open-source code; licence notices are in the repository. The installer is not code-signed."
+platforms = "Windows 10, Windows 11"
+
+[[apps]]
+id = "lantern-vector"
+name = "Lantern Vector"
+tagline = "Draw vector graphics"
+kind = "community"
+repo = "Bluetwinklez/lantern-vector"
+publisher = "Bluetwinklez"
+msi_publisher = "Bluetwinklez"
+upgrade_code = "D177AE81-C355-5790-AA1A-2523207CFFC7"
+msi_asset = "lantern-vector-{version}-windows-x64.msi"
+checksums = "SHA256SUMS.txt"
+color = [214, 150, 30]
+ink_light = [134, 90, 8]
+ink_dark = [255, 206, 110]
+icon_url = "https://raw.githubusercontent.com/Bluetwinklez/lantern-catalog/main/catalog/icons/lantern-vector-3454d9f5eab209b9b40681a22b81559b6ef37299000eadcf06c011867fa5c705.png"
+icon_sha256 = "3454d9f5eab209b9b40681a22b81559b6ef37299000eadcf06c011867fa5c705"
+
+[apps.details]
+headline = "Draw vector graphics."
+about = "A vector drawing app for logos, icons, posters and labels. Built from open-source code; licence notices are in the repository. The installer is not code-signed."
 platforms = "Windows 10, Windows 11"
